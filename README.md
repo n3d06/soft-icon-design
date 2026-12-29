@@ -2,7 +2,7 @@
 
 A skill that teaches AI agents to design original SVG icons with a soft, rounded, thin-stroke look.
 
-![Twelve sample icons](docs/preview.png)
+![Twelve sample icons](docs/preview.svg)
 
 ## Install
 

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Twelve soft icons">
+<rect width="1200" height="440" rx="36" fill="#cfe3d6"/>
+<g color="#1d4335" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(108 98) scale(4.6667)"><path d="M3 5h12M3 9h7M3 13h10"/></g>
+<g transform="translate(288 98) scale(4.6667)"><rect x="2" y="3.5" width="14" height="11" rx="2.5"/><path d="M5.5 6.75v4.5"/></g>
+<g transform="translate(468 98) scale(4.6667)"><path d="M10.75 4.5 7.3 7.95a1.485 1.485 0 0 0 0 2.1l3.45 3.45"/></g>
+<g transform="translate(648 98) scale(4.6667)"><path d="m7.25 4.5 3.45 3.45a1.485 1.485 0 0 1 0 2.1L7.25 13.5"/></g>
+<g transform="translate(828 98) scale(4.6667)"><circle cx="8" cy="8" r="4.75"/><path d="m11.5 11.5 3.25 3.25"/></g>
+<g transform="translate(1008 98) scale(4.6667)"><circle cx="4" cy="9" r="1.1" fill="currentColor" stroke="none"/><circle cx="9" cy="9" r="1.1" fill="currentColor" stroke="none"/><circle cx="14" cy="9" r="1.1" fill="currentColor" stroke="none"/></g>
+<g transform="translate(108 258) scale(4.6667)"><path d="M9 3.5v11M3.5 9h11"/></g>
+<g transform="translate(288 258) scale(4.6667)"><path d="M2.75 6A2.25 2.25 0 0 1 5 3.75h1.9c.6 0 1.15.25 1.55.7l.75.8c.28.3.7.5 1.1.5H13A2.25 2.25 0 0 1 15.25 8v4A2.25 2.25 0 0 1 13 14.25H5A2.25 2.25 0 0 1 2.75 12Z"/></g>
+<g transform="translate(468 258) scale(4.6667)"><path d="M9 5.25c-1.1-1.05-2.7-1.5-4.75-1.5a1.5 1.5 0 0 0-1.5 1.5v6.5a1.5 1.5 0 0 0 1.5 1.5c2.05 0 3.65.45 4.75 1.5 1.1-1.05 2.7-1.5 4.75-1.5a1.5 1.5 0 0 0 1.5-1.5v-6.5a1.5 1.5 0 0 0-1.5-1.5c-2.05 0-3.65.45-4.75 1.5Zm0 0v9.5"/></g>
+<g transform="translate(648 258) scale(4.6667)"><path d="M6.75 2.75v3m4.5-3v3m-6 0h7.5a1 1 0 0 1 1 1v1.5a4.75 4.75 0 0 1-9.5 0v-1.5a1 1 0 0 1 1-1ZM9 13v2.25"/></g>
+<g transform="translate(828 258) scale(4.6667)"><path d="M9 3.25c3.6 0 6.25 2.4 6.25 5.5s-2.65 5.5-6.25 5.5c-.8 0-1.55-.1-2.25-.35l-2.65.9a.6.6 0 0 1-.78-.74l.6-2.1c-.77-.91-1.17-2.01-1.17-3.21 0-3.1 2.65-5.5 6.25-5.5Z"/></g>
+<g transform="translate(1008 258) scale(4.6667)"><path d="M6 5.5 3.55 7.95a1.485 1.485 0 0 0 0 2.1L6 12.5m6-7 2.45 2.45a1.485 1.485 0 0 1 0 2.1L12 12.5m-1.9-8.25-2.2 9.5"/></g>
+</g>
+</svg>
