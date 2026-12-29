@@ -66,3 +66,7 @@ The skill walks an agent through reading a style, fixing one set of rules (18 ×
 Copy `skills/soft-icon-design` into your agent's skills folder (`~/.claude/skills/` for Claude Code), then ask for something like "draw 12 soft icons for this sidebar". The scripts need Node.js and nothing else.
 
 It teaches borrowing a *style*, not copying anyone's icons or fonts.
+
+## Giấy phép / License
+
+[MIT](LICENSE)
